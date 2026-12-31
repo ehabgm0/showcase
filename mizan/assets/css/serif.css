@@ -1,0 +1,4 @@
+@font-face{font-family:'Amiri';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/amiri-400.woff2) format('woff2')}
+@font-face{font-family:'Amiri';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/amiri-700.woff2) format('woff2')}
+h1,h2,h3,.h1,.h2,.h3,.hero h1,.phero h1,.brand-name{font-family:'Amiri','Cairo',serif}
+.hero h1,.phero h1{line-height:1.35}

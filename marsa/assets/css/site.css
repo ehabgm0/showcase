@@ -1,0 +1,14 @@
+/* مَرْسَى — palette and per-site overrides */
+:root{
+  --ink: #0B1F2A;
+  --ink-2: #14313F;
+  --ivory: #F2EBDD;
+  --paper: #FBF7EF;
+  --line: rgba(11,31,42,.12);
+  --line-2: rgba(11,31,42,.22);
+  --muted: #5C6B70;
+  --accent: #C2601F;
+  --accent-2: #9C4A14;
+  --accent-soft: #F4E7D8;
+}
+.dark{--accent:#E39A5C}.plan .tag{background:rgba(194,96,31,.14);color:#9C4A14}.credit a{color:#E39A5C}.foot a:hover{color:#E39A5C}.hero .eyebrow{color:#F0B884}

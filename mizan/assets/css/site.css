@@ -1,0 +1,26 @@
+/* مِيزان — palette and per-site overrides */
+:root{
+  --ink: #12141A;
+  --ink-2: #1C2028;
+  --ivory: #EDE6DA;
+  --paper: #FAF6EF;
+  --line: rgba(18,20,26,.13);
+  --line-2: rgba(18,20,26,.26);
+  --muted: #6A6459;
+  --accent: #8C2F2A;
+  --accent-2: #6E211D;
+  --accent-soft: #F2E8E3;
+}
+@font-face{font-family:'Amiri';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/amiri-400.woff2) format('woff2')}
+@font-face{font-family:'Amiri';font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/amiri-700.woff2) format('woff2')}
+h1,h2,h3,.h1,.h2,.h3,.brand-txt b{font-family:'Amiri','Cairo',serif}
+.hero .eyebrow,.phero .eyebrow{color:#C08A4E}
+.hero--type .lede{color:rgba(237,230,218,.8)}
+.hero--type .hero-stats{border-top-color:rgba(237,230,218,.18)}
+.hero--type .hero-stats dd{color:rgba(237,230,218,.62)}
+.dark{--accent:#D9A05B}
+.credit a{color:#D9A05B}
+.foot a:hover{color:#D9A05B}
+.brand-txt b{letter-spacing:.01em;font-size:1.12rem}
+.ixlist .ix-n{color:#A9762F;font-size:1.15rem}
+.pullquote blockquote::before{background:#A9762F}

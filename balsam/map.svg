@@ -1,0 +1,30 @@
+<div class="map reveal" role="img" aria-label="خريطة توضيحية لموقع العيادة في المعادي">
+<svg viewBox="0 0 640 520" width="640" height="520">
+  <rect width="640" height="520" fill="#EDEAE0"/>
+  <path d="M470 0 C455 120 500 200 470 300 C445 385 495 450 480 520 L640 520 L640 0 Z" fill="#D7E3DC"/>
+  <g stroke="#DCD6C6" stroke-width="10" fill="none">
+    <path d="M-20 120 H660"/><path d="M-20 260 H660"/><path d="M-20 400 H660"/>
+    <path d="M110 -20 V540"/><path d="M250 -20 V540"/><path d="M390 -20 V540"/>
+  </g>
+  <g stroke="#CFC7B2" stroke-width="3" fill="none">
+    <path d="M-20 60 H660"/><path d="M-20 190 H660"/><path d="M-20 330 H660"/><path d="M-20 465 H660"/>
+    <path d="M40 -20 V540"/><path d="M180 -20 V540"/><path d="M320 -20 V540"/><path d="M430 -20 V540"/>
+  </g>
+  <g fill="#E6E0D0">
+    <rect x="128" y="136" width="98" height="100" rx="4"/><rect x="268" y="136" width="98" height="100" rx="4"/>
+    <rect x="128" y="276" width="98" height="100" rx="4"/><rect x="268" y="276" width="98" height="100" rx="4"/>
+    <rect x="58" y="276" width="40" height="100" rx="4"/><rect x="58" y="136" width="40" height="100" rx="4"/>
+  </g>
+  <circle cx="250" cy="260" r="34" fill="#0E7C66" opacity=".12"/>
+  <g transform="translate(250 260)">
+    <path d="M0 12 C0 12 13 0 13 -9 A13 13 0 1 0 -13 -9 C-13 0 0 12 0 12 Z" fill="#0E7C66"/>
+    <circle cx="0" cy="-9" r="4.6" fill="#FFFDF8"/>
+  </g>
+  <g font-family="Cairo, sans-serif" font-size="15" font-weight="700" fill="#5F6B66" text-anchor="middle">
+    <text x="556" y="86" fill="#4C6B60">كورنيش النيل</text>
+    <text x="176" y="106">شارع ٧٧</text>
+    <text x="250" y="312" fill="#0A5F4E">بَلسَم</text>
+    <text x="120" y="492">المعادي</text>
+  </g>
+</svg>
+</div>

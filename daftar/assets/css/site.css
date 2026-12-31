@@ -1,0 +1,20 @@
+/* دَفْتَر — palette and per-site overrides */
+:root{
+  --ink: #0D1117;
+  --ink-2: #161C28;
+  --ivory: #EEF1F7;
+  --paper: #FFFFFF;
+  --line: rgba(13,17,23,.10);
+  --line-2: rgba(13,17,23,.22);
+  --muted: #5C6474;
+  --accent: #2F4BFF;
+  --accent-2: #1B33CC;
+  --accent-soft: #E8ECFF;
+}
+.hero--app .eyebrow{color:#C7F464}.hero--app .h1{color:#EEF1F7}
+.credit a{color:#C7F464}
+.dark{--accent:#9FB2FF}
+.pill{display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:700;color:#1B33CC;background:#E8ECFF;border-radius:99px;padding:.35rem .8rem;margin-bottom:.9rem}
+.foot a:hover{color:#9FB2FF}
+.dark .btn--accent{background:#2F4BFF;color:#fff}
+.dark .btn--accent:hover{background:#1B33CC}

@@ -1,0 +1,14 @@
+/* EhabGM — palette and per-site overrides */
+:root{
+  --ink: #15110C;
+  --ink-2: #2B241C;
+  --ivory: #F7F4EC;
+  --paper: #FFFCF6;
+  --line: rgba(21,17,12,.12);
+  --line-2: rgba(21,17,12,.22);
+  --muted: #6E6254;
+  --accent: #DF2000;
+  --accent-2: #B41A00;
+  --accent-soft: #F6E7E3;
+}
+.dark{--accent:#FF6A4D}.plan .tag{background:rgba(223,32,0,.12);color:#B41A00}.credit a{color:#FF6A4D}.foot a:hover{color:#FF6A4D}.hero .eyebrow{color:#FFB4A3}

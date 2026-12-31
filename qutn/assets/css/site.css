@@ -1,0 +1,14 @@
+/* قُطْن — palette and per-site overrides */
+:root{
+  --ink: #1A1714;
+  --ink-2: #2C2823;
+  --ivory: #EFE7DA;
+  --paper: #FBF7F0;
+  --line: rgba(26,23,20,.12);
+  --line-2: rgba(26,23,20,.22);
+  --muted: #6E6459;
+  --accent: #6B7F4B;
+  --accent-2: #52633A;
+  --accent-soft: #E9EBDD;
+}
+.dark{--accent:#A8BE85}.plan .tag{background:rgba(107,127,75,.16);color:#52633A}.credit a{color:#A8BE85}.foot a:hover{color:#A8BE85}.hero .eyebrow{color:#C3D3A8}

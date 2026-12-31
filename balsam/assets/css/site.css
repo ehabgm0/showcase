@@ -1,0 +1,19 @@
+/* بَلسَم — palette and per-site overrides */
+:root{
+  --ink: #0E2B26;
+  --ink-2: #1B3D36;
+  --ivory: #F6F3EC;
+  --paper: #FFFDF8;
+  --line: rgba(14,43,38,.12);
+  --line-2: rgba(14,43,38,.22);
+  --muted: #5F6B66;
+  --accent: #0E7C66;
+  --accent-2: #0A5F4E;
+  --accent-soft: #E4EFE9;
+}
+.plan .tag{background:rgba(14,124,102,.14);color:#0E7C66}
+.dark .plan li::before{background:#6FBFAC}
+.hero .eyebrow{color:#8FD3C2}
+.credit a{color:#8FD3C2}
+.foot a:hover{color:#8FD3C2}
+.hero .h1{font-size:clamp(2.1rem,5.4vw,4.4rem)}
